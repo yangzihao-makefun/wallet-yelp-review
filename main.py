@@ -4,6 +4,8 @@ import os
 # It keeps the receipts, counts the treats, and files the review
 # the owner would never write about himself.
 # Revision: two stars, nine treats, arithmetic as villain.
+# Would the wallet come back? It has nowhere else to live.
+# That is not loyalty, that is upholstery.
 LINE = (
     "\u2605\u2605\u2606\u2606\u2606 Ambitious owner, chaotic budgeting \u2014 fills me "
     "on payday, empties me on \u201cone small treat\u201d nine times, then "

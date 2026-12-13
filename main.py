@@ -1,9 +1,14 @@
 import os
 
-# A wallet reviews its owner: two stars for nine small treats
-# and outrage at basic arithmetic.
-# Revised: nine treats counted exactly; arithmetic is the villain.
-LINE = '★★☆☆☆ Ambitious owner, chaotic budgeting — fills me on payday, empties me on “one small treat” nine times, then acts betrayed by arithmetic.'
+# Wallet Yelp entry: the wallet is the reviewer, two stars.
+# It keeps the receipts, counts the treats, and files the review
+# the owner would never write about himself.
+# Revision: two stars, nine treats, arithmetic as villain.
+LINE = (
+    "\u2605\u2605\u2606\u2606\u2606 Ambitious owner, chaotic budgeting \u2014 fills me "
+    "on payday, empties me on \u201cone small treat\u201d nine times, then "
+    "acts betrayed by arithmetic."
+)
 
 
 def main():
